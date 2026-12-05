@@ -1,4 +1,4 @@
---platform=linux/arm64 amazoncorretto:8-alpine-jre
+--platform=linux/arm64 nginx:stable-alpine
 
 
 #支持私库
