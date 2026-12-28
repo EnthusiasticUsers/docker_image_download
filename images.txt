@@ -1,4 +1,6 @@
---platform=linux/arm64 amazoncorretto:8-alpine-jre
+mongo:8.0
+
+#--platform=linux/arm64 amazoncorretto:8-alpine-jre
 
 
 #支持私库
