@@ -1,5 +1,6 @@
-mongo:8.0
+--platform=linux/amd64 docker.m.daocloud.io/library/eclipse-temurin:17-jre
 
+#mongo:8.0
 #--platform=linux/arm64 amazoncorretto:8-alpine-jre
 
 
